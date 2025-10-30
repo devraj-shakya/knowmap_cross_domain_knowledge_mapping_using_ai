@@ -1,0 +1,16 @@
+flask
+pyngrok
+bcrypt
+pyjwt
+requests
+pandas
+streamlit
+networkx
+matplotlib
+pyvis
+spacy
+transformers
+torch
+neo4j
+sentence-transformers
+scikit-learn

@@ -15,7 +15,7 @@ import tempfile, json, os
 # -------------------------
 # Backend URL: replace with ngrok URL printed by backend
 # -------------------------
-BASE_URL = "https://779bc31afc64.ngrok-free.app"  # <- replace with your ngrok URL
+BASE_URL = os.getenv("BASE_URL", "http://localhost:5000")  
 
 st.set_page_config(page_title="Knowledge Graph Builder", page_icon="📂", layout="wide")
 
@@ -634,6 +634,7 @@ elif menu == "📊 Admin Dashboard":
 
         except Exception as e:
             st.error(f"Request failed: {e}")
+
 
 
 

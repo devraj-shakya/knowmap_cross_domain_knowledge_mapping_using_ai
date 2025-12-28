@@ -48,3 +48,8 @@ Admins can:
 - View all feedback
 - Manage triples (add/edit/delete)
 - View dashboard statistics
+
+<img width="1919" height="1079" alt="Screenshot 2025-10-31 192428" src="https://github.com/user-attachments/assets/68ffe2cd-260e-4f0e-9b7f-7d260585694b" />
+
+
+
